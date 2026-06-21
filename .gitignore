@@ -1,0 +1,15 @@
+# Ignore compiled sniffer binaries
+**/sniffer
+
+# Ignore dynamic packet capture dumps (except the sample capture)
+*.pcap
+!nivel3-pcap/capture.pcap
+
+# OS metadata
+.DS_Store
+
+# Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
